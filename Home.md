@@ -7,7 +7,7 @@ gestionan productos, categorías, marcas e inventario desde un panel separado.
 
 ## Integrantes del equipo
 
-- Tomás Gañán — Arquitecto
+- Tomás Gañán - Arquitecto
 - Mateo Gómez
 - Ismael García
 
