@@ -1,4 +1,4 @@
-# Funcionalidades interesantes
+# Funcionalidades
 
 El PDF exige al menos 4 funcionalidades distintas a crear/editar/borrar/leer.
 Estas son las implementadas hasta ahora:
