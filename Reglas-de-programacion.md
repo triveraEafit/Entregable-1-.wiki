@@ -109,10 +109,10 @@ de aprobarlo.
 
 27. Todo cambio de esquema se hace con una **migration** nueva, nunca
     editando una migration ya subida a `main`.
-28. Toda consulta usa Eloquent o el Query Builder con bindings — nunca
+28. Toda consulta usa Eloquent o el Query Builder con bindings - nunca
     concatenar SQL crudo con datos del usuario.
 29. Tablas en plural, columnas en `snake_case`.
-30. `$table->timestamps()` ya da `created_at`/`updated_at` — no
+30. `$table->timestamps()` ya da `created_at`/`updated_at` - no
     declararlos aparte.
 
 ---
