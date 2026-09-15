@@ -25,7 +25,7 @@ indentación, Pint las aplica solo.
 - Espacio antes/después de operadores (ej. `'$' . $var` → `'$'.$var`)
 - Líneas en blanco entre métodos
 
-## Qué NO cubre Pint (documentado aparte)
+## Qué NO cubre Pint
 
 Pint solo formatea, no impone convenciones de nombres ni de arquitectura
 — esas reglas están en la página de **[Reglas de programación](Reglas-de-programacion)**:
