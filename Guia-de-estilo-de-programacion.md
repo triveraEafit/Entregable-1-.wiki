@@ -1,5 +1,3 @@
-# Guía de estilo de programación
-
 Este proyecto usa **[Laravel Pint](https://laravel.com/docs/pint)** para
 el formato automático del código PHP, en vez de una guía de estilo manual.
 Pint ya viene instalado con el proyecto (es una dependencia de desarrollo
