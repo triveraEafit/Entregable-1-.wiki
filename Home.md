@@ -15,7 +15,7 @@ gestionan productos, categorías, marcas e inventario desde un panel separado.
 ## Páginas de esta wiki
 
 - [Entregable](Entregable)
-- [Guía de estilo de programación](Guia-de-estilo-de-programacion)
-- [Reglas de programación](Reglas-de-programacion)
-- [Funcionalidades interesantes](Funcionalidades-interesantes)
+- [Guía de estilo de programación](Guía de estilo de programación)
+- [Reglas de programación](Reglas de programación)
+- [Funcionalidades interesantes](Funcionalidades interesantes)
 - [Pantallazos](Pantallazos)
