@@ -1,3 +1,5 @@
+# Reglas de programación
+
 Estas reglas son de cumplimiento obligatorio (la "dictadura" del curso). Si
 un Pull Request no las sigue, el arquitecto lo remite a esta página antes
 de aprobarlo.
