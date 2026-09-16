@@ -1,6 +1,4 @@
-# Pantallazos
-
-## Secciones clave
+# Secciones clave
 
 ### 1. Panel de administrador — Productos
 
