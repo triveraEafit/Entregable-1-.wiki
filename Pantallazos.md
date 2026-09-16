@@ -1,14 +1,14 @@
 # Secciones clave
 
-### 1. Panel de administrador — Productos
+### 1. Panel de administrador - Productos
 
 <img width="700" alt="Panel admin - Productos" src="https://github.com/user-attachments/assets/968f154c-c893-435b-957c-00aa14fa5890">
 
-### 2. Panel de administrador — Categorías
+### 2. Panel de administrador - Categorías
 
 <img width="700" alt="Panel admin - Categorías" src="https://github.com/user-attachments/assets/628dff4e-7cb4-4b09-bfdb-e775f2a29137">
 
-### 3. Panel de administrador — Marcas
+### 3. Panel de administrador - Marcas
 
 <img width="700" alt="Panel admin - Marcas" src="https://github.com/user-attachments/assets/e2350202-488c-429f-beb5-9a8e12bfd3e7">
 
